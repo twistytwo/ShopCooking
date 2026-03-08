@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopCooking Planner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <h1>ShopCooking Family Planner</h1>
+        <p>Two-week calendar planner: Monday-Sunday for Week 1 and Week 2.</p>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="planTab">2-Week Calendar</button>
+        <button class="tab-btn" data-tab="summaryTab">Summary Shop + Plan</button>
+        <button class="tab-btn" data-tab="cookbookTab">Cookbook</button>
+      </nav>
+
+      <section id="planTab" class="tab-panel active">
+        <section class="card">
+          <h2>Schedule Meals</h2>
+          <p class="muted">Pick one user and one recipe for each day slot.</p>
+          <div id="calendarGrid"></div>
+        </section>
+        <section class="card">
+          <h2>Add Custom Recipe</h2>
+          <p class="muted">OpenAI-generated recipe + ingredients + method (serves 6).</p>
+          <form id="customRecipeForm" class="custom-form">
+            <input id="customRecipeName" type="text" maxlength="80" placeholder="Example: Smoky Chicken Bowl" required />
+            <button type="submit">Generate Recipe</button>
+          </form>
+          <p id="customRecipeMsg" class="muted"></p>
+        </section>
+      </section>
+
+      <section id="summaryTab" class="tab-panel">
+        <section class="card">
+          <h2>Weekly Menu View</h2>
+          <div id="menuSummary"></div>
+        </section>
+        <section class="card">
+          <h2>Combined Shopping List</h2>
+          <p class="muted">Only recipes actually placed on the 2-week calendar are included.</p>
+          <div id="shoppingList"></div>
+        </section>
+      </section>
+
+      <section id="cookbookTab" class="tab-panel">
+        <section class="card">
+          <h2>Cookbook (50 Recipes)</h2>
+          <p class="muted">Each recipe includes ingredients and cooking method.</p>
+          <div id="cookbookCuisineTabs" class="chip-row"></div>
+          <div id="cookbookList" class="plan-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="editDialog">
+      <form method="dialog" id="editForm">
+        <h3>Edit Recipe</h3>
+        <input type="hidden" id="editRecipeId" />
+        <label>
+          Recipe Name
+          <input id="editRecipeName" type="text" required />
+        </label>
+        <label>
+          Cuisine
+          <input id="editCuisine" type="text" placeholder="Example: French" required />
+        </label>
+        <label>
+          Method
+          <textarea id="editMethod" rows="5" required></textarea>
+        </label>
+        <label>
+          Ingredients (one per line: amount|unit|item)
+          <textarea id="editIngredients" rows="8" required></textarea>
+        </label>
+        <div class="dialog-actions">
+          <button value="cancel" type="button" id="cancelEdit">Cancel</button>
+          <button value="save" type="submit">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="/main.js"></script>
+  </body>
+</html>

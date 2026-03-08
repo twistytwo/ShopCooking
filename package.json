@@ -1,0 +1,9 @@
+{
+  "name": "shop-cooking",
+  "version": "1.0.0",
+  "description": "Family meal voting and shopping planner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

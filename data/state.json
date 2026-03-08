@@ -1,0 +1,160 @@
+{
+  "schedule": {
+    "week1": {
+      "monday": {
+        "user": "william",
+        "recipeId": "custom-1772918447074",
+        "servings": 6
+      },
+      "tuesday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "wednesday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "thursday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "friday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "saturday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "sunday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      }
+    },
+    "week2": {
+      "monday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "tuesday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "wednesday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "thursday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "friday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "saturday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      },
+      "sunday": {
+        "user": "",
+        "recipeId": "",
+        "servings": 6
+      }
+    }
+  },
+  "customRecipes": [
+    {
+      "id": "custom-1772918447074",
+      "name": "Beef Bourguignon",
+      "cuisine": "French",
+      "servings": 6,
+      "method": "1. Pat beef dry, cut into chunks, and season with salt and pepper.\n2. In a Dutch oven, brown turkey bacon pieces in olive oil; remove and set aside.\n3. Sear beef in batches until deeply browned; remove.\n4. Add onion and carrots, cook until softened, then stir in garlic and tomato paste.\n5. Sprinkle flour over vegetables and stir 1 minute.\n6. Pour in red wine and scrape browned bits from the pan.\n7. Return beef and bacon, add broth, thyme, and bay leaf. Bring to simmer.\n8. Cover and braise at 325F for about 2.5 hours until beef is tender.\n9. Saute mushrooms separately until browned, then stir into stew for the last 20 minutes.\n10. Roast or boil baby potatoes and serve stew over potatoes.",
+      "ingredients": [
+        {
+          "item": "beef chuck roast",
+          "amount": 4,
+          "unit": "lb"
+        },
+        {
+          "item": "turkey bacon",
+          "amount": 10,
+          "unit": "slices"
+        },
+        {
+          "item": "yellow onion",
+          "amount": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "carrots",
+          "amount": 5,
+          "unit": "whole"
+        },
+        {
+          "item": "cremini mushrooms",
+          "amount": 6,
+          "unit": "cups"
+        },
+        {
+          "item": "garlic",
+          "amount": 8,
+          "unit": "cloves"
+        },
+        {
+          "item": "tomato paste",
+          "amount": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "beef broth",
+          "amount": 5,
+          "unit": "cups"
+        },
+        {
+          "item": "red wine",
+          "amount": 3,
+          "unit": "cups"
+        },
+        {
+          "item": "olive oil",
+          "amount": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "whole wheat flour",
+          "amount": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh thyme",
+          "amount": 6,
+          "unit": "sprigs"
+        },
+        {
+          "item": "bay leaf",
+          "amount": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "baby potatoes",
+          "amount": 3,
+          "unit": "lb"
+        }
+      ]
+    }
+  ],
+  "deletedRecipeIds": []
+}

@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "r1",
+    "name": "Chicken Fried Rice",
+    "cuisine": "Chinese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "egg",
+        "amount": 6,
+        "unit": "whole"
+      },
+      {
+        "item": "peas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Cook rice in advance and chill so grains dry slightly.\n2. Scramble eggs in a wok and remove.\n3. Stir-fry diced chicken until fully cooked and browned.\n4. Add onion, carrots, and peas; cook until tender.\n5. Add chilled rice and toss over high heat.\n6. Return eggs and season with soy sauce and sesame oil."
+  },
+  {
+    "id": "r2",
+    "name": "Lemon Herb Chicken Quinoa Bowls",
+    "cuisine": "Mediterranean",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cucumber",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "tomatoes",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "feta cheese",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "olive oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Marinate chicken with olive oil, lemon, garlic, salt, and oregano.\n2. Grill or roast chicken until charred edges and juicy center.\n3. Cook quinoa and cool slightly.\n4. Toss quinoa with chopped cucumber, tomatoes, and chickpeas.\n5. Add feta and a lemon-olive oil dressing.\n6. Slice chicken and serve over salad bowls."
+  },
+  {
+    "id": "r3",
+    "name": "Turkey and Bean Chili",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "kidney beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "chili powder",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Brown beef until deeply caramelized.\n2. Add onion, pepper, and garlic and cook until soft.\n3. Stir in chili powder and toast 30 seconds.\n4. Add tomatoes and beans and simmer uncovered until thick.\n5. Cook brown rice separately.\n6. Serve chili over rice with optional herb garnish."
+  },
+  {
+    "id": "r4",
+    "name": "High Fiber Chicken Fajita Wraps",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "spinach",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Pat chicken dry, season with salt and pepper, and sear in batches for color.\n2. Lower heat and saute onion and garlic in the same pot.\n3. Add rice and measured water/broth; simmer covered until tender.\n4. Steam broccoli separately until just crisp-tender.\n5. Slice chicken and return to warm through.\n6. Fold in spinach at the end and finish with lemon juice and olive oil."
+  },
+  {
+    "id": "r5",
+    "name": "Mediterranean Chickpea Chicken Salad",
+    "cuisine": "Mediterranean",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cucumber",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "tomatoes",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "feta cheese",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "olive oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Marinate chicken with olive oil, lemon, garlic, salt, and oregano.\n2. Grill or roast chicken until charred edges and juicy center.\n3. Cook quinoa and cool slightly.\n4. Toss quinoa with chopped cucumber, tomatoes, and chickpeas.\n5. Add feta and a lemon-olive oil dressing.\n6. Slice chicken and serve over salad bowls."
+  },
+  {
+    "id": "r6",
+    "name": "Beef and Lentil Stuffed Peppers",
+    "cuisine": "Mixed",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r7",
+    "name": "Greek Yogurt Chicken Pasta Bake",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r8",
+    "name": "Tofu Veggie Peanut Stir Fry",
+    "cuisine": "Thai",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "firm tofu",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "edamame",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.4,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "ginger",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Press tofu 20 minutes, cut into cubes, and crisp in a hot pan.\n2. Cook rice separately and keep covered.\n3. Blanch or steam edamame and broccoli until tender-crisp.\n4. Stir-fry carrots with ginger until fragrant.\n5. Combine soy sauce and sesame oil, then toss with tofu and vegetables.\n6. Serve over rice immediately."
+  },
+  {
+    "id": "r9",
+    "name": "Turkey Meatballs and Whole Wheat Spaghetti",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground turkey",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "black beans",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Cook pasta in salted water to al dente; reserve some pasta water.\n2. Brown turkey thoroughly and break into small crumbles.\n3. Add onion, pepper, and garlic; cook until aromatic and soft.\n4. Stir in tomatoes and beans and simmer 15-20 minutes.\n5. Fold in pasta and loosen with pasta water as needed.\n6. Finish with parmesan and rest 5 minutes before serving."
+  },
+  {
+    "id": "r10",
+    "name": "Chicken Lentil Curry with Brown Rice",
+    "cuisine": "Indian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "greek yogurt",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "light cream",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 7,
+        "unit": "cloves"
+      },
+      {
+        "item": "garam masala",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Marinate chicken in yogurt, garlic, and half the garam masala for at least 30 minutes.\n2. Sear marinated chicken in batches until browned; set aside.\n3. Saute onions until golden, then add remaining garlic and spices.\n4. Stir in tomato sauce and simmer 10 minutes.\n5. Return chicken, add cream, and simmer gently until chicken is tender.\n6. Serve with brown rice and a squeeze of lemon."
+  },
+  {
+    "id": "r11",
+    "name": "Lean Beef Burrito Bowls",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r12",
+    "name": "Sheet Pan Chicken and Sweet Potatoes",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r13",
+    "name": "Beef and Black Bean Taco Salad",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r14",
+    "name": "Chicken and White Bean Soup",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r15",
+    "name": "Turkey Stuffed Zucchini Boats",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground turkey",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "black beans",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Cook pasta in salted water to al dente; reserve some pasta water.\n2. Brown turkey thoroughly and break into small crumbles.\n3. Add onion, pepper, and garlic; cook until aromatic and soft.\n4. Stir in tomatoes and beans and simmer 15-20 minutes.\n5. Fold in pasta and loosen with pasta water as needed.\n6. Finish with parmesan and rest 5 minutes before serving."
+  },
+  {
+    "id": "r16",
+    "name": "Chicken Shawarma Rice Bowls",
+    "cuisine": "Middle Eastern",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cucumber",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "tomatoes",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "feta cheese",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "olive oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Marinate chicken with olive oil, lemon, garlic, salt, and oregano.\n2. Grill or roast chicken until charred edges and juicy center.\n3. Cook quinoa and cool slightly.\n4. Toss quinoa with chopped cucumber, tomatoes, and chickpeas.\n5. Add feta and a lemon-olive oil dressing.\n6. Slice chicken and serve over salad bowls."
+  },
+  {
+    "id": "r17",
+    "name": "Beef and Broccoli Brown Rice",
+    "cuisine": "Chinese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "firm tofu",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "edamame",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.4,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "ginger",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Press tofu 20 minutes, cut into cubes, and crisp in a hot pan.\n2. Cook rice separately and keep covered.\n3. Blanch or steam edamame and broccoli until tender-crisp.\n4. Stir-fry carrots with ginger until fragrant.\n5. Combine soy sauce and sesame oil, then toss with tofu and vegetables.\n6. Serve over rice immediately."
+  },
+  {
+    "id": "r18",
+    "name": "Lentil and Turkey Shepherd Pie",
+    "cuisine": "British",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground turkey",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "black beans",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Cook pasta in salted water to al dente; reserve some pasta water.\n2. Brown turkey thoroughly and break into small crumbles.\n3. Add onion, pepper, and garlic; cook until aromatic and soft.\n4. Stir in tomatoes and beans and simmer 15-20 minutes.\n5. Fold in pasta and loosen with pasta water as needed.\n6. Finish with parmesan and rest 5 minutes before serving."
+  },
+  {
+    "id": "r19",
+    "name": "Chicken Enchilada Casserole",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r20",
+    "name": "Vegetarian Bean and Veggie Burritos",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r21",
+    "name": "Chicken and Spinach Lasagna Rollups",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r22",
+    "name": "Turkey and Quinoa Stuffed Cabbage",
+    "cuisine": "Mixed",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground turkey",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "black beans",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Cook pasta in salted water to al dente; reserve some pasta water.\n2. Brown turkey thoroughly and break into small crumbles.\n3. Add onion, pepper, and garlic; cook until aromatic and soft.\n4. Stir in tomatoes and beans and simmer 15-20 minutes.\n5. Fold in pasta and loosen with pasta water as needed.\n6. Finish with parmesan and rest 5 minutes before serving."
+  },
+  {
+    "id": "r23",
+    "name": "Beef Bourguignon",
+    "cuisine": "French",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "beef chuck roast",
+        "amount": 4,
+        "unit": "lb"
+      },
+      {
+        "item": "yellow onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "carrots",
+        "amount": 5,
+        "unit": "whole"
+      },
+      {
+        "item": "cremini mushrooms",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 8,
+        "unit": "cloves"
+      },
+      {
+        "item": "beef broth",
+        "amount": 5,
+        "unit": "cups"
+      },
+      {
+        "item": "red wine",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "thyme",
+        "amount": 6,
+        "unit": "sprigs"
+      }
+    ],
+    "method": "1. Sear beef cubes in a Dutch oven until browned on all sides.\n2. Add onion, carrot, and garlic and cook until aromatic.\n3. Pour in red wine and reduce by about one-third.\n4. Add broth and thyme, then cover and braise at 325F until tender.\n5. Brown mushrooms separately and stir in near the end.\n6. Simmer uncovered to thicken and serve hot."
+  },
+  {
+    "id": "r24",
+    "name": "Tofu Chickpea Curry",
+    "cuisine": "Indian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "greek yogurt",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "light cream",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 7,
+        "unit": "cloves"
+      },
+      {
+        "item": "garam masala",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Marinate chicken in yogurt, garlic, and half the garam masala for at least 30 minutes.\n2. Sear marinated chicken in batches until browned; set aside.\n3. Saute onions until golden, then add remaining garlic and spices.\n4. Stir in tomato sauce and simmer 10 minutes.\n5. Return chicken, add cream, and simmer gently until chicken is tender.\n6. Serve with brown rice and a squeeze of lemon."
+  },
+  {
+    "id": "r25",
+    "name": "Chicken Pesto Veggie Pasta",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r26",
+    "name": "Beef and Sweet Potato Hash",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r27",
+    "name": "Chicken and Bean Quesadillas",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r28",
+    "name": "Turkey Burger Bowls",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r29",
+    "name": "Chicken and Broccoli Alfredo Light",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r30",
+    "name": "Veggie and Lentil Bolognese",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r31",
+    "name": "Chicken Taco Soup",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r32",
+    "name": "Beef and Quinoa Stuffed Tomatoes",
+    "cuisine": "Mediterranean",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cucumber",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "tomatoes",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "feta cheese",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "olive oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Marinate chicken with olive oil, lemon, garlic, salt, and oregano.\n2. Grill or roast chicken until charred edges and juicy center.\n3. Cook quinoa and cool slightly.\n4. Toss quinoa with chopped cucumber, tomatoes, and chickpeas.\n5. Add feta and a lemon-olive oil dressing.\n6. Slice chicken and serve over salad bowls."
+  },
+  {
+    "id": "r33",
+    "name": "Turkey and Spinach Meatloaf",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r34",
+    "name": "Chicken and Barley Vegetable Stew",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r35",
+    "name": "Tofu and Edamame Grain Bowls",
+    "cuisine": "Japanese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "greek yogurt",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "light cream",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 7,
+        "unit": "cloves"
+      },
+      {
+        "item": "garam masala",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Marinate chicken in yogurt, garlic, and half the garam masala for at least 30 minutes.\n2. Sear marinated chicken in batches until browned; set aside.\n3. Saute onions until golden, then add remaining garlic and spices.\n4. Stir in tomato sauce and simmer 10 minutes.\n5. Return chicken, add cream, and simmer gently until chicken is tender.\n6. Serve with brown rice and a squeeze of lemon."
+  },
+  {
+    "id": "r36",
+    "name": "Chicken and Pinto Bean Nacho Bake",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "spinach",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Pat chicken dry, season with salt and pepper, and sear in batches for color.\n2. Lower heat and saute onion and garlic in the same pot.\n3. Add rice and measured water/broth; simmer covered until tender.\n4. Steam broccoli separately until just crisp-tender.\n5. Slice chicken and return to warm through.\n6. Fold in spinach at the end and finish with lemon juice and olive oil."
+  },
+  {
+    "id": "r37",
+    "name": "Beef and Cabbage Stir Fry",
+    "cuisine": "Chinese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "firm tofu",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "edamame",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.4,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "ginger",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Press tofu 20 minutes, cut into cubes, and crisp in a hot pan.\n2. Cook rice separately and keep covered.\n3. Blanch or steam edamame and broccoli until tender-crisp.\n4. Stir-fry carrots with ginger until fragrant.\n5. Combine soy sauce and sesame oil, then toss with tofu and vegetables.\n6. Serve over rice immediately."
+  },
+  {
+    "id": "r38",
+    "name": "Turkey Chili Mac",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "kidney beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "chili powder",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Brown beef until deeply caramelized.\n2. Add onion, pepper, and garlic and cook until soft.\n3. Stir in chili powder and toast 30 seconds.\n4. Add tomatoes and beans and simmer uncovered until thick.\n5. Cook brown rice separately.\n6. Serve chili over rice with optional herb garnish."
+  },
+  {
+    "id": "r39",
+    "name": "Chicken Parmesan Meatballs",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "spinach",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Pat chicken dry, season with salt and pepper, and sear in batches for color.\n2. Lower heat and saute onion and garlic in the same pot.\n3. Add rice and measured water/broth; simmer covered until tender.\n4. Steam broccoli separately until just crisp-tender.\n5. Slice chicken and return to warm through.\n6. Fold in spinach at the end and finish with lemon juice and olive oil."
+  },
+  {
+    "id": "r40",
+    "name": "Bean and Veggie Power Chili",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "kidney beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "diced tomatoes",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "chili powder",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Brown beef until deeply caramelized.\n2. Add onion, pepper, and garlic and cook until soft.\n3. Stir in chili powder and toast 30 seconds.\n4. Add tomatoes and beans and simmer uncovered until thick.\n5. Cook brown rice separately.\n6. Serve chili over rice with optional herb garnish."
+  },
+  {
+    "id": "r41",
+    "name": "Chicken Burrito Casserole",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r42",
+    "name": "Protein Veggie Egg Scramble Bowls",
+    "cuisine": "American",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "lean ground beef",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato sauce",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Rinse quinoa and cook until fluffy; hold warm.\n2. Brown beef deeply to build flavor, then drain excess fat.\n3. Add onion and carrot; cook until softened.\n4. Stir in chickpeas and tomato sauce and simmer until thickened.\n5. Fold in cooked quinoa for body.\n6. Top with mozzarella and cover until melted."
+  },
+  {
+    "id": "r43",
+    "name": "Beef and Bean Whole Wheat Tacos",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r44",
+    "name": "Chicken Teriyaki Brown Rice Bowls",
+    "cuisine": "Japanese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 7,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "spinach",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Pat chicken dry, season with salt and pepper, and sear in batches for color.\n2. Lower heat and saute onion and garlic in the same pot.\n3. Add rice and measured water/broth; simmer covered until tender.\n4. Steam broccoli separately until just crisp-tender.\n5. Slice chicken and return to warm through.\n6. Fold in spinach at the end and finish with lemon juice and olive oil."
+  },
+  {
+    "id": "r45",
+    "name": "Persian Saffron Chicken and Rice",
+    "cuisine": "Persian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "basmati rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "garlic",
+        "amount": 5,
+        "unit": "cloves"
+      },
+      {
+        "item": "turmeric",
+        "amount": 2,
+        "unit": "tsp"
+      },
+      {
+        "item": "saffron",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "greek yogurt",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Bloom saffron in warm water for 10 minutes.\n2. Marinate chicken with yogurt, turmeric, garlic, and lemon.\n3. Sear marinated chicken until golden; finish cooking gently.\n4. Cook basmati rice until fluffy.\n5. Fold saffron water into rice and rest covered.\n6. Serve saffron rice with sliced chicken and onions."
+  },
+  {
+    "id": "r46",
+    "name": "Tofu Mushroom Garlic Noodles",
+    "cuisine": "Chinese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "firm tofu",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "edamame",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.4,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "ginger",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Press tofu 20 minutes, cut into cubes, and crisp in a hot pan.\n2. Cook rice separately and keep covered.\n3. Blanch or steam edamame and broccoli until tender-crisp.\n4. Stir-fry carrots with ginger until fragrant.\n5. Combine soy sauce and sesame oil, then toss with tofu and vegetables.\n6. Serve over rice immediately."
+  },
+  {
+    "id": "r47",
+    "name": "Chicken Tomato Basil Orzo",
+    "cuisine": "Italian",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken breast",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat pasta",
+        "amount": 2.5,
+        "unit": "lb"
+      },
+      {
+        "item": "marinara sauce",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "parmesan",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "mozzarella",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "garlic",
+        "amount": 6,
+        "unit": "cloves"
+      },
+      {
+        "item": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "basil",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "method": "1. Season chicken and pan-sear until golden on both sides.\n2. Finish chicken in the oven until cooked through, then slice.\n3. Simmer marinara with garlic and basil for deeper flavor.\n4. Cook pasta to al dente and toss lightly with sauce.\n5. Layer chicken over pasta, add mozzarella and parmesan.\n6. Broil briefly to melt cheese and serve immediately."
+  },
+  {
+    "id": "r48",
+    "name": "Beef and Bean Enchilada Skillet",
+    "cuisine": "Mexican",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "whole wheat tortillas",
+        "amount": 12,
+        "unit": "whole"
+      },
+      {
+        "item": "black beans",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "corn",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "bell pepper",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "onion",
+        "amount": 2,
+        "unit": "whole"
+      },
+      {
+        "item": "salsa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cheddar",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "method": "1. Season chicken with cumin, chili powder, salt, and pepper.\n2. Sear chicken, then finish cooking through; slice thin.\n3. Saute peppers and onions until lightly charred.\n4. Warm beans and corn with a little salsa.\n5. Assemble tortillas or casserole layers with chicken and vegetables.\n6. Add cheddar and heat until melted, then serve."
+  },
+  {
+    "id": "r49",
+    "name": "Turkey and Vegetable Stir Fry",
+    "cuisine": "Chinese",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "firm tofu",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "brown rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "edamame",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "broccoli florets",
+        "amount": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "carrots",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "low sodium soy sauce",
+        "amount": 0.4,
+        "unit": "cup"
+      },
+      {
+        "item": "sesame oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "ginger",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "method": "1. Press tofu 20 minutes, cut into cubes, and crisp in a hot pan.\n2. Cook rice separately and keep covered.\n3. Blanch or steam edamame and broccoli until tender-crisp.\n4. Stir-fry carrots with ginger until fragrant.\n5. Combine soy sauce and sesame oil, then toss with tofu and vegetables.\n6. Serve over rice immediately."
+  },
+  {
+    "id": "r50",
+    "name": "Chicken Greek Power Plates",
+    "cuisine": "Greek",
+    "servings": 6,
+    "ingredients": [
+      {
+        "item": "chicken thighs",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "item": "quinoa",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "cucumber",
+        "amount": 3,
+        "unit": "whole"
+      },
+      {
+        "item": "tomatoes",
+        "amount": 4,
+        "unit": "whole"
+      },
+      {
+        "item": "chickpeas",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "feta cheese",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "olive oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "amount": 2,
+        "unit": "whole"
+      }
+    ],
+    "method": "1. Marinate chicken with olive oil, lemon, garlic, salt, and oregano.\n2. Grill or roast chicken until charred edges and juicy center.\n3. Cook quinoa and cool slightly.\n4. Toss quinoa with chopped cucumber, tomatoes, and chickpeas.\n5. Add feta and a lemon-olive oil dressing.\n6. Slice chicken and serve over salad bowls."
+  }
+]
